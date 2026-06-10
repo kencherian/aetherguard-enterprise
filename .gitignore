@@ -1,0 +1,19 @@
+# Python Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Next.js Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment Configurations (Security Guardrails)
+.env
+backend/.env
+frontend/.env.local
+
+# Operating System Logs
+.DS_Store
+Thumbs.db
