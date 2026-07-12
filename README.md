@@ -1,9 +1,3 @@
-Here is a professional, production-grade README.md for your project repository. It clearly presents the architecture, safety features, and installation instructions for other engineers or hiring teams looking at your work.
-
-Create a file named README.md at the very root of your workspace directory (aetherguard-enterprise/) and paste this markdown:
-
-Markdown
-
 # AetherGuard Enterprise
 
 AetherGuard Enterprise is an autonomous, zero-trust network incident response platform. It ingests live telemetry packet metadata stream entries, evaluates indicator of compromise (IoC) exploit strings using an agentic generative AI framework, and executes automated isolation workflows safely wrapped inside deterministic bitwise boundary interlocks.
