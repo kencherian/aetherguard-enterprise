@@ -2,28 +2,6 @@
 
 AetherGuard Enterprise is an autonomous, zero-trust network incident response platform. It ingests live telemetry packet metadata stream entries, evaluates indicator of compromise (IoC) exploit strings using an agentic generative AI framework, and executes automated isolation workflows safely wrapped inside deterministic bitwise boundary interlocks.
 
----
-
-## 🚀 Core Architecture Engine
-
-The architecture leverages a high-speed asynchronous data transit split to guarantee that network-edge isolation commands complete within milliseconds without data-loss vulnerability vectors.
-
-+-------------------------------------------------------------+
-| Next.js frontend View Port |
-+-------------------------------------------------------------+
-|
-(REST API JSON Transit)
-v
-+-------------------------------------------------------------+
-| FastAPI Server Application Router |
-+-------------------------------------------------------------+
-| | |
-v v v
-+------------------+ +--------------------+ +---------------------+
-| Supabase Storage | | Gemini Core AI | | Python Bitwise |
-| telemetry_events | | gemini-2.5-flash | | Safety Interlock |
-+------------------+ +--------------------+ +---------------------+
-
 1. **Ingestion & Storage Layer:** Raw metrics hit the FastAPI ingestion router and are instantly archived to the Supabase PostgreSQL data layer using an optimized, auto-generated UUID key indexing framework.
 2. **Agentic Reasoning Layer:** Telemetry objects route down to the Google GenAI SDK powered by `gemini-2.5-flash`. By passing static `response_schema` object templates via Pydantic v2, the agent returns real-time threat evaluations with absolute JSON structural conformity.
 3. **Deterministic Safety Shield:** Proposed containment IP targets pass through a mathematical `BitwiseValidator` processing block. This serves as a hardcoded perimeter firewall that blocks the model from making isolation errors or blocking mission-critical subnets (e.g., identity enclaves or core data nodes).
